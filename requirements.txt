@@ -1,0 +1,7 @@
+numpy>=2.0        # np.trapezoid requires NumPy 2.x
+scipy
+matplotlib
+torch             # CPU build is sufficient
+optuna
+scikit-learn      # ROC curves in sensing_operation_claude.py
+plotly            # imported by notebook cell 17 (interactive Pareto plots)
